@@ -21,7 +21,7 @@ Hemos desarrollado un algoritmo que asigna una puntuación basada en la distanci
 | 0 - 10              | 10000           |
 | 10 - 20             | 7500            |
 | 20 - 50            | 5000            |
-| 50 - 1000            | 2500            |
+| 50 - 100            | 2500            |
 | 100+                | 1000            |
 
 
