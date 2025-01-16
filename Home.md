@@ -13,6 +13,8 @@ Exmiembros/Colaboradores: Mar Mèlich
 ## Tecnologias usadas en el Proyecto:
 
 - **PHP**
+- **HTML**
+- **CSS**
 - **JAVASCRIPT**
 - **MYSQL**
 
