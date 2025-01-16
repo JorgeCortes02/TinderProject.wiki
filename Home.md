@@ -3,8 +3,9 @@
 Bienvenido a la wiki de nuestro proyecto: IETINDER, la app de ligoteo. 
 
 Este repositorio corresponde al grupo 2, conformado por:
-- Jorge Cortés
+
 - Mar Melich
+- Jorge Cortés
 - William Molina
 
 ## Tecnologias usadas en el Proyecto:
