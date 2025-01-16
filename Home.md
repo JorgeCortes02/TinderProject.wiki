@@ -13,16 +13,6 @@ Este repositorio corresponde al grupo 2, conformado por:
 - **JAVASCRIPT**
 - **MYSQL**
 
-## Documentación
-
-En esta wiki encontrarás:
-
-- Guía de instalación
-- Estructura del proyecto
-- Guías de contribución
-- Referencias de API
-- Preguntas frecuentes (FAQ)
-
 ## Instalación y Despliegue
 
 No hace falta instalar nada! Accede a la siguiente URL y empieza ya!!!
